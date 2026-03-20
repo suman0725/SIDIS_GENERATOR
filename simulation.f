@@ -29,7 +29,7 @@ ccc Target type ! 0-> p, 1-> 2H, 2-> 3H, 3-> 3He, 4-> 4He, 5-> 6Li,
 ccc               6-> 7Li, 7-> C, 8-> Al, 9-> Fe, 10-> Sn, 11-> Pb
 ccc               12-> Ne, 13-> Kr, 14-> Xe
 ccc               15-> Cu       
-      iTg = 15
+      iTg = 7
 
 ccc Collider options
 c     integer iColl !1 = activate collider kinematic
